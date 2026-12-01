@@ -19,6 +19,10 @@ To check the password screen before the day, open the site as `index.html?rehear
 
 Two honest notes: this is a static site, so the letter and reasons are readable in `script.js` by anyone who opens the page source; the lock is for an ordinary visitor, not a determined one. And `gateEnabled: false` in `CONFIG` switches the lock off entirely.
 
+## When an update doesn't show up
+
+Phones keep a saved copy of the files. After uploading a new version, bump the number in the two `?v=` tags in `index.html` (`style.css?v=5`, `script.js?v=5`) to `v=6`, and the next visit fetches the new files. To see it immediately on a phone that has the old copy, open the link in a private tab or add `?x=1` to the end of the address.
+
 ## Make it personal
 
 Everything you'd want to change is in the `CONFIG` block at the very top of `script.js`:
